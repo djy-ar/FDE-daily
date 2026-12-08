@@ -2,13 +2,12 @@
  "meta": {
   "siteName": "FDE 每日行业动态",
   "topic": "Forward Deployed Engineer (FDE)",
-  "updated": "2026-12-07 16:46 北京时间",
+  "updated": "2026-12-08 19:09 北京时间",
   "nextRun": "每天 08:30 北京时间（GitHub Actions cron '30 0 * * *' UTC）",
   "generatedBy": "scripts/update.py（自动抓取，仅搬运来源原文，不做主观改写）",
-  "count": 47,
-  "lastRunAdded": 0,
+  "count": 48,
+  "lastRunAdded": 1,
   "lastRunFailedSources": [
-   "Hacker News",
    "Google News 中文",
    "Google News EN",
    "TechCrunch",
@@ -18,6 +17,28 @@
   "window": "首版覆盖 2026-05 至今"
  },
  "items": [
+  {
+   "id": "0953ab640da4af2e",
+   "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+   "title": "US LinkedIn job posts for \"forward deployed engineer\" in one week [video]",
+   "summary": "",
+   "source": "Hacker News",
+   "sourceUrl": "https://news.ycombinator.com/",
+   "published": "2026-12-08",
+   "lang": "en",
+   "tier": "社区讨论",
+   "tags": [
+    "HN",
+    "story",
+    "author_shivansh3121",
+    "story_50800200"
+   ],
+   "hn": {
+    "id": "50800200",
+    "points": 2,
+    "comments": 2
+   }
+  },
   {
    "id": "9e303072bfad2a3b",
    "url": "https://anthropic-partners.skilljar.com/path/claude-fde",
